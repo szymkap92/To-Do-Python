@@ -1,0 +1,17 @@
+# Professional ToDoList Application Requirements
+# Aplikacja wymaga tylko standardowych bibliotek Pythona
+
+# Podstawowe wymagania
+# Python >= 3.7 (wymagane dla dataclasses)
+# Tkinter (wbudowany w Python)
+# json (wbudowany)
+# datetime (wbudowany)
+# os (wbudowany)
+# typing (wbudowany od Python 3.5+)
+
+# Opcjonalne rozszerzenia (do przyszłego rozwoju):
+# PyQt5==5.15.7         # Alternatywny framework GUI
+# Pillow>=8.0.0         # Obsługa obrazków
+# pytest>=6.0.0        # Testy jednostkowe
+# black>=21.0.0         # Formatowanie kodu
+# mypy>=0.910           # Type checking
